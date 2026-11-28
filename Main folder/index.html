@@ -1,0 +1,900 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Adrian Calderon’s portfolio in Physical Therapy, Healthcare Operations, Software Quality Assurance, and Automation.">
+  <meta name="theme-color" content="#0F172A">
+  <title>Adrian Calderon | Portfolio</title>
+  <!-- The AC brand mark: navy circle, Inter lettering. The square touch icon gets rounded corners from iOS. -->
+  <link rel="icon" href="./favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" type="image/png" href="./icon-192.png" sizes="192x192">
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png">
+  <!-- Link previews (LinkedIn, Messenger, Slack, X). Once the site has its web address:
+       change og:image to the full https:// address of the image and add
+       <meta property="og:url" content="https://your-address/">. Most apps ignore relative image paths. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Adrian Calderon">
+  <meta property="og:title" content="Adrian Calderon | Physical Therapist · Healthcare Technology">
+  <meta property="og:description" content="Projects in Physical Therapy, Healthcare Operations, Software Quality Assurance, and Automation.">
+  <meta property="og:image" content="./Pictures/og-preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Adrian Calderon, Physical Therapist and Healthcare Technology portfolio">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- Profile links for the contact card and footer. Paste your LinkedIn address into the first content="",
+       and save your résumé as the PDF named in the second. Each link stays hidden until it is filled in. -->
+  <meta name="portfolio:linkedin" content="">
+  <meta name="portfolio:resume" content="./Adrian-Calderon-Resume.pdf">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&amp;display=swap">
+  <!-- Bump ?v= on every link whenever a CSS or JS file changes, so returning visitors get the new files. portfolio.js passes it on to the home graph scripts. -->
+  <link rel="stylesheet" href="./portfolio.css?v=20261128-4">
+  <script src="./portfolio.js?v=20261128-4" defer></script>
+  <script src="./about-character-contours.js?v=20261128-4" defer></script>
+  <script src="./about-character.js?v=20261128-4" defer></script>
+</head>
+<body>
+  <svg class="workflow-symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0">
+    <symbol id="project-arrow" viewBox="0 0 24 24">
+      <path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="metric-track" viewBox="0 0 48 48">
+      <circle cx="24" cy="24" r="22" fill="none" stroke="#d2d2d7" stroke-width="2.4"/>
+    </symbol>
+    <symbol id="diagram-check" viewBox="0 0 24 24">
+      <path d="m5 12 4.5 4.5L19 7" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-chevron" viewBox="0 0 24 24">
+      <path d="m9.5 6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <!-- Project icons for the index strip. -->
+    <symbol id="icon-pin" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-5.6-6.5-10.6a6.5 6.5 0 0 1 13 0C18.5 15.4 12 21 12 21Z"/><circle cx="12" cy="10.4" r="2.4"/></g>
+    </symbol>
+    <symbol id="icon-book" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 5.8c2.9-1.3 5.8-1.2 8.5.6 2.7-1.8 5.6-1.9 8.5-.6v12.4c-2.9-1.3-5.8-1.2-8.5.6-2.7-1.8-5.6-1.9-8.5-.6Z"/><path d="M12 6.4v12.4"/></g>
+    </symbol>
+    <symbol id="icon-rubric" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4.5" width="14" height="16.5" rx="2.5"/><path d="M9 4.5v-.9c0-.6.4-1.1 1-1.1h4c.6 0 1 .5 1 1.1v.9"/><path d="m8.8 12.8 2.2 2.2 4.4-4.6"/></g>
+    </symbol>
+    <symbol id="icon-clinic" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><path d="M12 8v8M8 12h8"/></g>
+    </symbol>
+    <symbol id="icon-sheet" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><path d="M3.5 9.5h17M3.5 14.5h17M9.5 9.5v10"/></g>
+    </symbol>
+    <symbol id="icon-calendar" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></g><circle cx="12" cy="15" r="1.5" fill="currentColor"/>
+    </symbol>
+    <symbol id="icon-chat" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 6.5A2.5 2.5 0 0 1 7 4h10a2.5 2.5 0 0 1 2.5 2.5v7A2.5 2.5 0 0 1 17 16h-5.5L7 19.8V16a2.5 2.5 0 0 1-2.5-2.5Z"/><path d="M8.5 9h7M8.5 12h4.5"/></g>
+    </symbol>
+  </svg>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <nav class="wrap navigation" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Adrian Calderon, home">
+        <span class="brand-mark" aria-hidden="true">AC</span><span>Adrian Calderon</span>
+      </a>
+      <div class="nav-links" id="site-nav-links">
+        <a href="#home">Home</a>
+        <a href="#skills">Projects</a>
+        <a href="#purpose">Purpose</a>
+        <a href="#experience">Experience</a>
+        <a href="#about">About</a>
+      </div>
+      <a class="nav-contact pill" href="#contact">Contact</a>
+      <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav-links">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section class="hero" id="home" data-portfolio-view="home" aria-labelledby="hero-title">
+      <div class="graph-track" id="graph-stage" aria-hidden="true"></div>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <div class="hero-portrait">
+            <img src="./Pictures/adrian-avatar.jpg" alt="Adrian carrying a weight during a Spartan obstacle race" width="240" height="240" fetchpriority="high">
+          </div>
+          <p class="eyebrow" data-editable="home-identity">Physical Therapist · Healthcare Technology</p>
+          <h1 id="hero-title" data-editable="home-greeting">Hi, I’m Adrian.</h1>
+        </div>
+        <div class="hero-actions">
+          <a class="pill hero-primary" href="#skills">View projects</a>
+          <a class="pill hero-secondary" href="#about">About me</a>
+        </div>
+        <div class="graph-index" id="graph-index">
+          <button class="graph-menu-toggle" type="button" aria-expanded="false" aria-controls="network-link-panel">
+            Browse network links <span class="graph-menu-mark" aria-hidden="true"></span>
+          </button>
+          <nav aria-label="Network links" class="graph-link-panel" id="network-link-panel" inert>
+            <ul>
+              <li><a href="#experience" data-node="clinical" style="--branch-color: #58c4b6">Clinical Care</a></li>
+              <li><a href="#norsked" data-node="norsked" style="--branch-color: #58c4b6">NorSked</a></li>
+              <li><a href="#scheduling" data-node="scheduling" style="--branch-color: #58c4b6">Patient Scheduling</a></li>
+              <li><a href="#quality-assurance" data-node="qa" style="--branch-color: #F97316">Software QA</a></li>
+              <li><a href="#agentnortem" data-node="agent" style="--branch-color: #F97316">AgentNortem</a></li>
+              <li><a href="#opd-hub" data-node="opd" style="--branch-color: #58c4b6">OPD Hub</a></li>
+              <li><a href="#internship-grading" data-node="grading" style="--branch-color: #8db6eb">Internship Grading</a></li>
+              <li><a href="#internship-feedback" data-node="feedback" style="--branch-color: #8db6eb">Internship Feedback</a></li>
+              <li><a href="#norti" data-node="norti" style="--branch-color: #8db6eb">Norti Learning Lab</a></li>
+            </ul>
+          </nav>
+        </div>
+        <div id="hero-motion-root"></div>
+      </div>
+    </section>
+
+    <section class="section work" id="skills" data-portfolio-view="skills" aria-labelledby="work-title">
+      <nav class="project-progress" id="project-progress" aria-label="Project progress" hidden>
+        <div class="wrap project-progress-inner">
+          <a class="progress-label" href="#results"><span class="progress-name">NorSked</span><span class="progress-count">1/7</span></a>
+          <a class="progress-step" data-progress-prev href="#results" aria-label="All projects"><svg class="project-arrow progress-arrow-back" aria-hidden="true"><use href="#project-arrow"/></svg></a>
+          <a class="progress-step" data-progress-next href="#norti" aria-label="Next project: Norti Learning Lab"><svg class="project-arrow" aria-hidden="true"><use href="#project-arrow"/></svg></a>
+          <ol class="progress-track" aria-hidden="true"></ol>
+        </div>
+      </nav>
+
+      <div class="wrap work-intro">
+        <div class="work-heading">
+          <h2 id="work-title" data-editable="work-heading" data-reveal="sweep">Selected projects<span class="period">.</span></h2>
+          <p data-editable="work-intro" data-reveal>Projects I planned, built, or tested across healthcare, Hospital Operations, and small-business software.</p>
+        </div>
+        <p class="project-link-notice" id="project-link-notice" hidden>That project link couldn’t be found. <a href="#results">Browse all projects</a>.</p>
+        <nav id="results" aria-label="Browse projects" data-reveal>
+          <!-- Tag colours match the home graph's branches: Clinical, QA, and Education. -->
+          <ul class="project-list" role="list">
+            <li><a class="project-preview" href="#norsked" data-tag="clinical">
+              <span class="project-icon" aria-hidden="true"><svg><use href="#icon-pin"/></svg></span>
+              <strong>NorSked</strong>
+              <span class="project-tag">Clinical</span>
+            </a></li>
+            <li><a class="project-preview" href="#norti" data-tag="education">
+              <span class="project-icon" aria-hidden="true"><svg><use href="#icon-book"/></svg></span>
+              <strong>Norti Learning Lab</strong>
+              <span class="project-tag">Education</span>
+            </a></li>
+            <li><a class="project-preview" href="#internship-grading" data-tag="education">
+              <span class="project-icon" aria-hidden="true"><svg><use href="#icon-rubric"/></svg></span>
+              <strong>Internship Grading</strong>
+              <span class="project-tag">Education</span>
+            </a></li>
+            <li><a class="project-preview" href="#opd-hub" data-tag="clinical">
+              <span class="project-icon" aria-hidden="true"><svg><use href="#icon-clinic"/></svg></span>
+              <strong>OPD Hub</strong>
+              <span class="project-tag">Clinical</span>
+            </a></li>
+            <li><a class="project-preview" href="#agentnortem" data-tag="qa">
+              <span class="project-icon" aria-hidden="true"><svg><use href="#icon-sheet"/></svg></span>
+              <strong>AgentNortem</strong>
+              <span class="project-tag">QA</span>
+            </a></li>
+            <li><a class="project-preview" href="#scheduling" data-tag="clinical">
+              <span class="project-icon" aria-hidden="true"><svg><use href="#icon-calendar"/></svg></span>
+              <strong>Patient Scheduling</strong>
+              <span class="project-tag">Clinical</span>
+            </a></li>
+            <li><a class="project-preview" href="#internship-feedback" data-tag="education">
+              <span class="project-icon" aria-hidden="true"><svg><use href="#icon-chat"/></svg></span>
+              <strong>Internship Feedback</strong>
+              <span class="project-tag">Education</span>
+            </a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="project-sections">
+        <!-- Flagship showcases: full-width bands with a device preview. -->
+        <article class="project showcase showcase-light norsked-feature" id="norsked" data-tag="clinical" aria-labelledby="nor-title">
+          <div class="wrap showcase-inner">
+            <header class="showcase-head">
+              <div class="showcase-eyebrow" data-reveal>
+                <h3 class="project-name" id="nor-title" tabindex="-1" data-editable="nor-title">NorSked</h3>
+                <span class="project-tag">Clinical</span>
+              </div>
+              <p class="project-headline" data-reveal>Find therapy closer to home</p>
+              <p class="project-description" data-editable="nor-feature-description" data-reveal><span class="product-name">NorSked</span> helps patients in the Philippines find Physical Therapists, Occupational Therapists, and Speech-Language Pathologists. Patients can request a visit, and therapists manage bookings from a private workspace.</p>
+              <p class="showcase-actions" data-reveal><a class="project-cta" href="https://www.norsked.com/">Visit NorSked <svg class="project-arrow" aria-hidden="true"><use href="#project-arrow"/></svg></a></p>
+            </header>
+            <figure class="project-figure showcase-stage" data-reveal="fade">
+              <img class="stage-map" src="./Pictures/norsked-map.webp" alt="Map of the Philippines with appointment pins." width="900" height="1175" loading="lazy" decoding="async">
+              <!-- An illustrated booking screen. To show a real screenshot instead, replace .phone-ui with
+                   <img class="device-shot" src="./Pictures/norsked-screen.webp" alt="…"> and drop role/aria-label here. -->
+              <div class="device device-phone" role="img" aria-label="Illustrated NorSked booking screen: physical therapists listed with their next available times, a row of time slots for Tuesday, and a Request a visit button.">
+                <div class="device-screen phone-ui" aria-hidden="true">
+                  <span class="phone-status"><span>9:41</span><span class="phone-island"></span><span class="phone-battery"></span></span>
+                  <span class="phone-brand">NorSked</span>
+                  <span class="phone-title">Find a therapist</span>
+                  <span class="phone-search"><svg><use href="#icon-pin"/></svg>City or province</span>
+                  <span class="phone-chips"><span class="is-on">PT</span><span>OT</span><span>SLP</span></span>
+                  <span class="phone-list">
+                    <span class="phone-card is-picked"><span class="phone-avatar"></span><span class="phone-who"><span class="phone-bar"></span><span>Physical Therapist</span></span><span class="phone-slot">Tue<b>9:00</b></span></span>
+                    <span class="phone-card"><span class="phone-avatar"></span><span class="phone-who"><span class="phone-bar is-short"></span><span>Physical Therapist</span></span><span class="phone-slot">Wed<b>2:30</b></span></span>
+                    <span class="phone-card"><span class="phone-avatar"></span><span class="phone-who"><span class="phone-bar"></span><span>Physical Therapist</span></span><span class="phone-slot">Fri<b>10:00</b></span></span>
+                  </span>
+                  <span class="phone-section">Available on Tuesday</span>
+                  <span class="phone-times"><span class="is-on">9:00</span><span>10:30</span><span>1:00</span><span>3:30</span></span>
+                  <span class="phone-button">Request a visit</span>
+                  <span class="phone-home"></span>
+                </div>
+              </div>
+              <div class="stage-callout" aria-hidden="true">
+                <svg><use href="#diagram-check"/></svg>
+                <span><strong>Request sent</strong>Confirmed once the therapist accepts</span>
+              </div>
+            </figure>
+            <div class="showcase-story">
+              <div class="project-flow" data-reveal>
+                <h4>How booking works</h4>
+                <ol class="project-workflow" role="list">
+                  <li>Find a therapist</li>
+                  <li>Request a visit</li>
+                  <li>Receive confirmation</li>
+                </ol>
+              </div>
+              <div class="story-facet" data-reveal>
+                <h4 id="norsked-booking" tabindex="-1">Booking and conflict checks</h4>
+                <p>Patients can compare profiles and available times by specialty and location. Once a therapist accepts a request, NorSked checks for conflicts before adding it to the practice calendar.</p>
+              </div>
+              <div class="story-facet" data-reveal>
+                <h4>My role</h4>
+                <p data-editable="nor-role">I planned the rollout for patients, therapists, and guests and defined what the therapist dashboard needed to show, including appointment calendars, availability, and patient profiles.</p>
+              </div>
+              <div class="story-facet" data-reveal>
+                <h4>Outcome</h4>
+                <p data-editable="nor-outcome">The beta began onboarding therapists by invitation.</p>
+                <ul class="project-metrics" role="list" aria-label="Project metrics">
+                  <li class="project-metric">
+                    <strong class="metric-value">3</strong>
+                    <span>Bookable therapy disciplines</span>
+                  </li>
+                  <li class="project-metric">
+                    <strong class="metric-value">3</strong>
+                    <span>Steps to request an appointment</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="project showcase showcase-dark" id="norti" data-tag="education" aria-labelledby="norti-title">
+          <div class="wrap showcase-inner">
+            <header class="showcase-head">
+              <div class="showcase-eyebrow" data-reveal>
+                <h3 class="project-name" id="norti-title" tabindex="-1">Norti Learning Lab</h3>
+                <span class="project-tag">Education</span>
+              </div>
+              <p class="project-headline" data-reveal>Turn practice into a study plan</p>
+              <p class="project-description" data-editable="norti-description" data-reveal>Norti Learning Lab helps Physical Therapy learners prepare for clinical exams with self-paced practice, answer explanations, and a record of past sessions.</p>
+            </header>
+            <figure class="project-figure showcase-stage" data-reveal="fade">
+              <!-- An illustrated practice screen. A real screenshot (an img with alt text) can replace the drawing inside .device-screen. -->
+              <div class="device device-laptop">
+                <div class="device-lid">
+                  <div class="device-screen">
+                    <svg class="norti-screen" viewBox="0 0 800 500" role="img" aria-label="Illustrated Norti Learning Lab practice session. The question asks which motion bends a joint. Flexion is selected, and the answer explanation says flexion decreases the joint angle." focusable="false">
+                      <rect width="800" height="500" fill="#F5F5F7"/>
+                      <rect width="186" height="500" fill="#FFFFFF"/>
+                      <path d="M186.5 0v500" stroke="#E5E5EA"/>
+                      <circle cx="35" cy="39" r="12" fill="#3466A8"/>
+                      <path d="m29.5 39 4 4 7.5-8" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                      <text class="ns-brand" x="56" y="45">Norti</text>
+                      <rect x="16" y="76" width="154" height="38" rx="10" fill="#E7EFFA"/>
+                      <text class="ns-nav ns-nav-on" x="32" y="100">Practice</text>
+                      <text class="ns-nav" x="32" y="144">Exam mode</text>
+                      <text class="ns-nav" x="32" y="184">Session history</text>
+                      <text class="ns-label" x="32" y="246">SUBJECTS</text>
+                      <text class="ns-sub" x="32" y="274">Anatomy</text>
+                      <text class="ns-sub" x="32" y="300">Physiology</text>
+                      <text class="ns-sub" x="32" y="326">Clinical Assessment</text>
+                      <text class="ns-sub" x="32" y="352">Clinical Management</text>
+                      <text class="ns-h" x="216" y="50">Practice session</text>
+                      <text class="ns-meta" x="216" y="74">Anatomy · 20 questions · Untimed</text>
+                      <text class="ns-meta" x="764" y="50" text-anchor="end">Question 4 of 20</text>
+                      <rect x="604" y="64" width="160" height="6" rx="3" fill="#E5E5EA"/>
+                      <rect x="604" y="64" width="32" height="6" rx="3" fill="#3466A8"/>
+                      <rect x="216.5" y="96.5" width="547" height="236" rx="16" fill="#FFFFFF" stroke="#E5E5EA"/>
+                      <text class="ns-q" x="240" y="136">Which motion bends a joint?</text>
+                      <rect x="240.5" y="156.5" width="499" height="44" rx="10" fill="#FFFFFF" stroke="#D2D2D7"/>
+                      <rect x="240.5" y="210.5" width="499" height="44" rx="10" fill="#E7EFFA" stroke="#3466A8" stroke-width="1.5"/>
+                      <rect x="240.5" y="264.5" width="499" height="44" rx="10" fill="#FFFFFF" stroke="#D2D2D7"/>
+                      <circle cx="264" cy="178.5" r="7" fill="#FFFFFF" stroke="#AEAEB2" stroke-width="1.5"/>
+                      <circle cx="264" cy="232.5" r="7" fill="#3466A8"/>
+                      <circle cx="264" cy="232.5" r="2.6" fill="#FFFFFF"/>
+                      <circle cx="264" cy="286.5" r="7" fill="#FFFFFF" stroke="#AEAEB2" stroke-width="1.5"/>
+                      <text class="ns-opt" x="284" y="184">Extension</text>
+                      <text class="ns-opt ns-opt-on" x="284" y="238">Flexion</text>
+                      <text class="ns-opt" x="284" y="292">Rotation</text>
+                      <path d="m704 232.5 6 6 12-12.5" fill="none" stroke="#3466A8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+                      <rect x="216" y="348" width="548" height="120" rx="16" fill="#E7EFFA"/>
+                      <text class="ns-exp" x="240" y="384">Answer explanation</text>
+                      <text class="ns-body" x="240" y="414">Flexion decreases the joint angle.</text>
+                      <text class="ns-meta" x="240" y="446">Reference</text>
+                      <rect x="310" y="437" width="150" height="10" rx="5" fill="#C9D9F0"/>
+                    </svg>
+                  </div>
+                </div>
+                <div class="device-base" aria-hidden="true"></div>
+              </div>
+            </figure>
+            <div class="showcase-story">
+              <div class="project-flow" data-reveal>
+                <h4 id="norti-features-title">How learners use it</h4>
+                <ol class="project-workflow" role="list">
+                  <li>Choose a study session</li>
+                  <li>Answer questions</li>
+                  <li>Review explanations</li>
+                </ol>
+              </div>
+              <div class="story-facet" data-reveal>
+                <h4 id="norti-study-modes" tabindex="-1">Study modes and session history</h4>
+                <p>Set a 20-, 30-, or 50-question session in timed exam mode or untimed practice. Questions cover Anatomy, Physiology, Clinical Assessment, and Clinical Management. Review answer references and use session history to identify topics to revisit.</p>
+              </div>
+              <div class="story-facet" data-reveal>
+                <h4>My role</h4>
+                <p data-editable="norti-role">As platform owner, I manage Norti Learning Lab.</p>
+              </div>
+              <div class="story-facet" data-reveal>
+                <h4>By the numbers</h4>
+                <ul class="project-metrics" role="list" aria-label="Project metrics">
+                  <li class="project-metric">
+                    <strong class="metric-value" data-count>500</strong>
+                    <span>Practice questions</span>
+                  </li>
+                  <li class="project-metric">
+                    <strong class="metric-value">4</strong>
+                    <span>Subject areas</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- The remaining projects: a Bento grid of tiles, each with its own colour. -->
+        <section class="bento" aria-labelledby="bento-title">
+          <div class="wrap">
+            <div class="bento-heading">
+              <h3 id="bento-title" data-reveal>More projects<span class="period">.</span></h3>
+              <p data-reveal>Tools for clinic teams, clinical educators, and small businesses.</p>
+            </div>
+            <div class="bento-grid">
+              <article class="project tile" id="internship-grading" data-tag="education" aria-labelledby="grading-title" data-reveal="fade">
+                <div class="tile-head" data-reveal>
+                  <div class="tile-eyebrow">
+                    <h4 class="project-name" id="grading-title" tabindex="-1">Internship Grading</h4>
+                    <span class="project-tag">Education</span>
+                  </div>
+                  <p class="project-headline">Move intern assessments online</p>
+                  <p class="project-description" data-editable="grading-description">Clinical instructors use this portal to score interns, record feedback, and review reports. It moved the Clinical Skills Assessment online and eliminated printed grading sheets.</p>
+                  <p class="project-role"><strong>My role.</strong> <span data-editable="grading-role">As internship coordinator, I moved the Clinical Skills Assessment form into this portal.</span></p>
+                </div>
+                <figure class="project-figure" data-reveal>
+                  <svg class="project-diagram" viewBox="0 0 480 320" role="img" aria-label="A rubric with checked criteria and an example scored report for an intern." focusable="false">
+                    <rect class="diagram-panel" x="29" y="35" width="263" height="233" rx="20"/>
+                    <text class="diagram-title" x="53" y="76">Rubric checklist</text>
+                    <path class="diagram-line" d="M53 93h215"/>
+                    <rect class="diagram-highlight" x="53" y="108" width="26" height="26" rx="5"/>
+                    <rect class="diagram-highlight" x="53" y="157" width="26" height="26" rx="5"/>
+                    <rect class="diagram-highlight" x="53" y="206" width="26" height="26" rx="5"/>
+                    <g class="diagram-teal">
+                      <use href="#diagram-check" x="57" y="112" width="18" height="18"/>
+                      <use href="#diagram-check" x="57" y="161" width="18" height="18"/>
+                      <use href="#diagram-check" x="57" y="210" width="18" height="18"/>
+                    </g>
+                    <text x="92" y="128">Assessment</text>
+                    <text x="92" y="177">Technique</text>
+                    <text x="92" y="226">Documentation</text>
+                    <rect class="diagram-panel" x="264" y="103" width="189" height="184" rx="20"/>
+                    <text class="diagram-title" x="284" y="140">Score report</text>
+                    <text class="diagram-score" x="284" y="192">18 / 20</text>
+                    <text x="284" y="220">Example score</text>
+                    <rect class="diagram-wash" x="284" y="241" width="147" height="9" rx="4.5"/>
+                    <rect class="diagram-teal" x="284" y="241" width="132" height="9" rx="4.5"/>
+                  </svg>
+                </figure>
+                <div class="tile-foot">
+                  <ul class="project-metrics" role="list" aria-label="Project metrics">
+                    <li class="project-metric">
+                      <strong class="metric-value">19</strong>
+                      <span>Rubric criteria</span>
+                    </li>
+                    <li class="project-metric">
+                      <strong class="metric-value">6</strong>
+                      <span>Steps from scoring to review</span>
+                    </li>
+                  </ul>
+                  <div class="project-flow">
+                    <h5 id="grading-features-title">How instructors use it</h5>
+                    <ol class="project-workflow" role="list">
+                      <li>Select an intern</li>
+                      <li>Score the assessment</li>
+                      <li>Review the report</li>
+                    </ol>
+                  </div>
+                  <details class="project-more">
+                    <summary id="internship-grading-osce">OSCE and rubric scoring</summary>
+                    <p>Instructors complete a shared rubric for regular evaluations and use a separate digital form for the OSCE. Submitted scores and comments stay with each intern’s report, which instructors can reopen when a correction is needed.</p>
+                  </details>
+                </div>
+              </article>
+
+              <article class="project tile" id="opd-hub" data-tag="clinical" aria-labelledby="opd-title" data-reveal="fade">
+                <div class="tile-head" data-reveal>
+                  <div class="tile-eyebrow">
+                    <h4 class="project-name" id="opd-title" tabindex="-1">OPD Hub</h4>
+                    <span class="project-tag">Clinical</span>
+                  </div>
+                  <p class="project-headline">Keep outpatient visits in one place</p>
+                  <p class="project-description" data-editable="opd-description">Outpatient Physical Therapy staff use OPD Hub to coordinate appointments, document the treatment delivered, and reconcile the day’s visits.</p>
+                  <p class="project-role"><strong>My role.</strong> <span data-editable="opd-role">As platform owner, I manage OPD Hub.</span></p>
+                </div>
+                <figure class="project-figure" data-reveal>
+                  <svg class="project-diagram" viewBox="0 0 480 320" role="img" aria-label="A patient chart showing check-in, treatment, and checkout as three visit milestones." focusable="false">
+                    <rect class="diagram-panel" x="32" y="32" width="416" height="247" rx="21"/>
+                    <text class="diagram-title" x="57" y="76">Patient chart</text>
+                    <rect class="diagram-wash" x="57" y="95" width="366" height="59" rx="10"/>
+                    <circle class="diagram-selected" cx="85" cy="124" r="17"/>
+                    <circle class="diagram-teal" cx="85" cy="120" r="4.5"/>
+                    <path class="diagram-teal" d="M77 131a8 8 0 0 1 16 0Z"/>
+                    <path class="diagram-teal-lines" d="M115 117h105m-105 15h72"/>
+                    <path class="diagram-line" d="M279 111v27m16-13h102"/>
+                    <path class="diagram-progress" d="M108 204h264"/>
+                    <g class="diagram-selected">
+                      <circle cx="108" cy="204" r="16"/>
+                      <circle cx="240" cy="204" r="16"/>
+                      <circle cx="372" cy="204" r="16"/>
+                    </g>
+                    <g class="diagram-teal">
+                      <use href="#diagram-check" x="98" y="194" width="20" height="20"/>
+                      <use href="#diagram-check" x="230" y="194" width="20" height="20"/>
+                      <use href="#diagram-check" x="362" y="194" width="20" height="20"/>
+                    </g>
+                    <g class="diagram-emphasis" text-anchor="middle">
+                      <text x="108" y="251">Check-in</text>
+                      <text x="240" y="251">Treatment</text>
+                      <text x="372" y="251">Checkout</text>
+                    </g>
+                  </svg>
+                </figure>
+                <div class="tile-foot">
+                  <ul class="project-metrics" role="list" aria-label="Project metrics">
+                    <li class="project-metric">
+                      <strong class="metric-value">6</strong>
+                      <span>Visit steps</span>
+                    </li>
+                    <li class="project-metric">
+                      <strong class="metric-value">3</strong>
+                      <span>Areas in Daily Review</span>
+                    </li>
+                  </ul>
+                  <div class="project-flow">
+                    <h5 id="opd-features-title">How clinic staff use it</h5>
+                    <ol class="project-workflow" role="list">
+                      <li>Register the patient</li>
+                      <li>Record treatment</li>
+                      <li>Complete checkout</li>
+                    </ol>
+                  </div>
+                  <details class="project-more">
+                    <summary id="opd-daily-review">Daily Review and reconciliation</summary>
+                    <p>At checkout, staff save the time, update the visit count, and mark the treatment census. Daily Review gives staff a place to check the day’s records and retry pending updates.</p>
+                  </details>
+                </div>
+              </article>
+
+              <article class="project tile tile-dark" id="agentnortem" data-tag="qa" aria-labelledby="agent-title" data-reveal="fade">
+                <div class="tile-head" data-reveal>
+                  <div class="tile-eyebrow">
+                    <h4 class="project-name" id="agent-title" tabindex="-1" data-editable="agent-title">AgentNortem</h4>
+                    <span class="project-tag">QA</span>
+                  </div>
+                  <p class="project-headline">Test the tracker from the buyer’s side</p>
+                  <p class="project-description" data-editable="agent-summary"><span class="product-name">AgentNortem</span> is a spreadsheet-based costing tracker released in three editions for small food businesses in the Philippines.</p>
+                  <p class="project-role"><strong>My role.</strong> <span data-editable="agent-role">I tested the installation customers go through after purchase.</span></p>
+                </div>
+                <figure class="project-figure" data-reveal>
+                  <svg class="project-diagram" viewBox="0 0 480 320" role="img" aria-label="A sample costing spreadsheet with ingredient quantities and costs, marked with a QA check." focusable="false">
+                    <rect class="diagram-panel" x="35" y="30" width="394" height="247" rx="20"/>
+                    <text class="diagram-title" x="59" y="72">Sample costing sheet</text>
+                    <rect class="diagram-wash" x="58" y="92" width="347" height="43" rx="7"/>
+                    <path class="diagram-line" d="M58 173h347m-347 40h347m-347 38h347M223 95v156m81-156v156"/>
+                    <g class="diagram-emphasis">
+                      <text x="71" y="120">Ingredient</text>
+                      <text x="236" y="120">Qty</text>
+                      <text x="322" y="120">Cost</text>
+                    </g>
+                    <text x="71" y="160">Flour</text>
+                    <text x="236" y="160">1 kg</text>
+                    <text x="322" y="160">₱65</text>
+                    <text x="71" y="201">Sugar</text>
+                    <text x="236" y="201">1 kg</text>
+                    <text x="322" y="201">₱80</text>
+                    <text class="diagram-emphasis" x="71" y="240">Total</text>
+                    <text class="diagram-emphasis" x="322" y="240">₱145</text>
+                    <rect class="diagram-highlight diagram-badge" x="270" y="254" width="187" height="52" rx="26"/>
+                    <use class="diagram-teal" href="#diagram-check" x="290" y="270" width="22" height="22"/>
+                    <text class="diagram-emphasis" x="321" y="287">QA check</text>
+                  </svg>
+                </figure>
+                <div class="tile-foot">
+                  <ul class="project-metrics" role="list" aria-label="Project metrics">
+                    <li class="project-metric">
+                      <strong class="metric-value" data-count>131</strong>
+                      <span>QA checks completed</span>
+                    </li>
+                    <li class="project-metric">
+                      <strong class="metric-value">3</strong>
+                      <span>Installation defects fixed</span>
+                    </li>
+                  </ul>
+                  <div class="project-flow">
+                    <h5>How I tested installation</h5>
+                    <ol class="project-workflow" role="list">
+                      <li>Follow the buyer’s setup</li>
+                      <li>Run QA checks</li>
+                      <li>Verify installation fixes</li>
+                    </ol>
+                  </div>
+                  <details class="project-more">
+                    <summary id="agentnortem-release-testing">Release testing</summary>
+                    <p data-editable="agent-details">I documented a seven-step test for buyers installing the tracker and prepared onboarding materials for beta testers. The tracker uses Google Sheets, Excel, and Apps Script.</p>
+                  </details>
+                </div>
+              </article>
+
+              <article class="project tile" id="scheduling" data-tag="clinical" aria-labelledby="scheduling-title" data-reveal="fade">
+                <div class="tile-head" data-reveal>
+                  <div class="tile-eyebrow">
+                    <h4 class="project-name" id="scheduling-title" tabindex="-1" data-editable="scheduling-title">Patient Scheduling</h4>
+                    <span class="project-tag">Clinical</span>
+                  </div>
+                  <p class="project-headline">Plan visits and follow-ups with less manual work</p>
+                  <p class="project-description" data-editable="scheduling-summary">An AI-assisted workflow proposes visit times and follow-ups around availability and travel distance.</p>
+                  <p class="project-role"><strong>My role.</strong> <span data-editable="scheduling-role">I use it for my own scheduling and review each suggested plan before confirming appointments.</span></p>
+                </div>
+                <figure class="project-figure" data-reveal>
+                  <svg class="project-diagram" viewBox="0 0 480 320" role="img" aria-label="A calendar with a dotted route connecting three visits on Monday, Wednesday, and Friday." focusable="false">
+                    <rect class="diagram-panel" x="35" y="30" width="410" height="251" rx="20"/>
+                    <text class="diagram-title" x="58" y="72">Visit calendar</text>
+                    <rect class="diagram-wash" x="57" y="92" width="366" height="38" rx="7"/>
+                    <g class="diagram-emphasis" text-anchor="middle">
+                      <text x="94" y="118">Mon</text>
+                      <text x="167" y="118">Tue</text>
+                      <text x="240" y="118">Wed</text>
+                      <text x="313" y="118">Thu</text>
+                      <text x="386" y="118">Fri</text>
+                    </g>
+                    <path class="diagram-line" d="M57 183h366m-366 63h366M130 130v116m73-116v116m74-116v116m73-116v116"/>
+                    <path class="diagram-route" d="M94 156c80 0 78 58 146 58s72-58 146-58"/>
+                    <g class="diagram-selected">
+                      <circle cx="94" cy="156" r="16"/>
+                      <circle cx="240" cy="214" r="16"/>
+                      <circle cx="386" cy="156" r="16"/>
+                    </g>
+                    <g class="diagram-emphasis" text-anchor="middle">
+                      <text x="94" y="163">1</text>
+                      <text x="240" y="221">2</text>
+                      <text x="386" y="163">3</text>
+                    </g>
+                  </svg>
+                </figure>
+                <div class="tile-foot">
+                  <ul class="project-metrics" role="list" aria-label="Project metrics">
+                    <li class="project-metric">
+                      <span class="metric-ring" data-percent style="--metric-percent: 50">
+                        <svg viewBox="0 0 48 48" aria-hidden="true">
+                          <use href="#metric-track"/>
+                          <circle class="metric-fill" cx="24" cy="24" r="22" pathLength="100" transform="rotate(-90 24 24)"/>
+                        </svg>
+                        <strong data-count data-editable="metric-scheduling">~50%</strong>
+                      </span>
+                      <span>Estimated reduction in my scheduling workload</span>
+                    </li>
+                  </ul>
+                  <div class="project-flow">
+                    <h5>How I plan visits</h5>
+                    <ol class="project-workflow" role="list">
+                      <li>Enter availability and follow-ups</li>
+                      <li>Generate a draft schedule</li>
+                      <li>Review and confirm</li>
+                    </ol>
+                  </div>
+                  <details class="project-more">
+                    <summary id="scheduling-estimate">How I estimated the time savings</summary>
+                    <p>The estimate reflects the reduction I saw in my own scheduling workload: putting the first draft together took less manual work, while reviewing the proposed appointments stayed part of my routine.</p>
+                  </details>
+                </div>
+              </article>
+
+              <article class="project tile tile-wide" id="internship-feedback" data-tag="education" aria-labelledby="feedback-title" data-reveal="fade">
+                <div class="tile-head" data-reveal>
+                  <div class="tile-eyebrow">
+                    <h4 class="project-name" id="feedback-title" tabindex="-1">Internship Feedback</h4>
+                    <span class="project-tag">Education</span>
+                  </div>
+                  <p class="project-headline">Organize feedback by rotation</p>
+                  <p class="project-description">Interns submit feedback through one portal, and internship coordinators can review responses by outpatient or inpatient rotation.</p>
+                  <p class="project-role"><strong>My role.</strong> <span data-editable="feedback-role">As platform owner, I manage the feedback portal.</span></p>
+                </div>
+                <figure class="project-figure" data-reveal>
+                  <svg class="project-diagram" viewBox="0 0 480 320" role="img" aria-label="Intern feedback branches into separate speech bubbles for outpatient and inpatient rotations." focusable="false">
+                    <path class="diagram-route" d="M195 151h30c22 0 17-67 43-67h11m-54 67c22 0 17 76 43 76h11"/>
+                    <circle class="diagram-teal" cx="225" cy="151" r="5"/>
+                    <path class="diagram-panel" d="M44 101h131a20 20 0 0 1 20 20v62a20 20 0 0 1-20 20H97l-23 20v-20H44a20 20 0 0 1-20-20v-62a20 20 0 0 1 20-20Z"/>
+                    <text class="diagram-emphasis" x="110" y="138" text-anchor="middle">Feedback</text>
+                    <path class="diagram-teal-lines" d="M60 160h100m-100 16h75"/>
+                    <path class="diagram-panel" d="M296 35h124a20 20 0 0 1 20 20v55a20 20 0 0 1-20 20h-72l-22 17v-17h-30a20 20 0 0 1-20-20V55a20 20 0 0 1 20-20Z"/>
+                    <path class="diagram-panel" d="M296 177h124a20 20 0 0 1 20 20v55a20 20 0 0 1-20 20h-72l-22 17v-17h-30a20 20 0 0 1-20-20v-55a20 20 0 0 1 20-20Z"/>
+                    <g text-anchor="middle">
+                      <text class="diagram-title" x="358" y="80">Outpatient</text>
+                      <text x="358" y="106">rotation</text>
+                      <text class="diagram-title" x="358" y="222">Inpatient</text>
+                      <text x="358" y="248">rotation</text>
+                    </g>
+                  </svg>
+                </figure>
+                <div class="tile-foot">
+                  <ul class="project-metrics" role="list" aria-label="Project metrics">
+                    <li class="project-metric">
+                      <strong class="metric-value">2</strong>
+                      <span>Rotation types: outpatient and inpatient</span>
+                    </li>
+                  </ul>
+                  <div class="project-flow">
+                    <h5>How feedback is collected</h5>
+                    <ol class="project-workflow" role="list">
+                      <li>Collect intern feedback</li>
+                      <li>Organize responses by rotation</li>
+                    </ol>
+                  </div>
+                  <details class="project-more">
+                    <summary id="internship-feedback-responses">Outpatient and inpatient responses</summary>
+                    <p>The portal keeps the two sets of responses separate so coordinators can review feedback within the relevant rotation.</p>
+                  </details>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <div class="wrap">
+        <div class="section-next work-next">
+          <p data-reveal>See the experience behind these projects or get in touch to discuss your own.</p>
+          <div class="project-next-actions" data-reveal>
+            <a class="pill pill-dark" href="#contact">Contact Adrian</a>
+            <a class="pill" href="#experience">View experience <svg class="project-arrow" aria-hidden="true"><use href="#icon-chevron"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section purpose" id="purpose" data-portfolio-view="purpose" aria-labelledby="purpose-title">
+      <!-- Character-led opening: the site's character thinks it over, then the page answers why. -->
+      <div class="wrap page-intro">
+        <span class="story-character story-thinking" aria-hidden="true" data-reveal="fade"></span>
+        <p class="eyebrow" data-reveal>Purpose</p>
+        <h2 id="purpose-title" data-editable="purpose-heading" data-reveal="sweep">Give clinicians time back<span class="period">.</span></h2>
+        <p class="lead" data-editable="purpose-lead" data-reveal>I’ve seen how much work sits behind a single appointment: accurate records, clear handoffs, and a schedule that works for both the patient and the team.</p>
+        <p class="purpose-goal" data-editable="purpose-copy" data-reveal>My goal is to make that work easier so clinicians have more time for patients.</p>
+      </div>
+      <section class="story-band purpose-chapters professional-development" id="professional-development" aria-labelledby="development-title">
+        <div class="wrap">
+          <div class="band-heading">
+            <h3 id="development-title" data-reveal>Professional development<span class="period">.</span></h3>
+            <p data-reveal>Three areas I keep building on.</p>
+          </div>
+          <ol class="chapters" role="list">
+            <li class="chapter" data-tag="clinical" data-reveal>
+              <figure class="chapter-scene"><img src="./Pictures/clinical-practice-doodle-male-therapist.webp" alt="Drawing of a physical therapist coaching an older man through a seated leg exercise." width="720" height="720" loading="lazy" decoding="async"></figure>
+              <p class="chapter-number">01</p>
+              <h4>Clinical Practice</h4>
+              <p data-editable="development-clinical">I earned a Sports Physical Therapy certification and apply that perspective to Rehabilitation, exercise, and return-to-activity planning.</p>
+            </li>
+            <li class="chapter" data-tag="education" data-reveal>
+              <figure class="chapter-scene"><img src="./Pictures/clinical-education-doodle.webp" alt="Drawing of a clinician teaching a learner with a knee anatomy chart." width="720" height="720" loading="lazy" decoding="async"></figure>
+              <p class="chapter-number">02</p>
+              <h4>Clinical Education</h4>
+              <p data-editable="development-education">I coordinated Continuing Professional Development applications for a dysphagia seminar across four allied health disciplines and helped put Clinical Skills Assessments online.</p>
+            </li>
+            <li class="chapter" data-tag="technology" data-reveal>
+              <figure class="chapter-scene"><img src="./Pictures/healthcare-technology-doodle.webp" alt="Drawing of a clinician confirming an appointment on a tablet." width="720" height="720" loading="lazy" decoding="async"></figure>
+              <p class="chapter-number">03</p>
+              <h4>Healthcare Technology</h4>
+              <p data-editable="development-technology">I strengthen my Product Planning, AI-Assisted Development, and Software Testing skills by building tools for learning, scheduling, and Clinical Operations.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+      <div class="wrap">
+        <div class="section-next">
+          <p data-reveal>See where this work happened, from hospital rehabilitation to home visits.</p>
+          <a class="pill pill-dark" href="#experience" data-reveal>Next: Experience <svg class="project-arrow" aria-hidden="true"><use href="#project-arrow"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section experience" id="experience" data-portfolio-view="experience" aria-labelledby="experience-title">
+      <!-- Character-led opening: teamwork in hospital programs. -->
+      <div class="wrap page-intro">
+        <span class="story-character story-chatting" aria-hidden="true" data-reveal="fade"></span>
+        <h2 id="experience-title" data-reveal="sweep">Experience<span class="period">.</span></h2>
+        <p class="page-intro-text" data-reveal>Clinical Practice, hospital programs, and the systems that support them.</p>
+      </div>
+      <div class="wrap">
+        <section class="experience-roles" aria-labelledby="experience-roles-title">
+          <h3 class="band-title" id="experience-roles-title" data-reveal>Where I’ve worked<span class="period">.</span></h3>
+          <div class="experience-list" data-reveal>
+            <details name="experience-role" open>
+              <summary><span><strong>Baguio General Hospital and Medical Center</strong><small>Rehabilitation, Internship Coordination, and Staff Wellness</small></span></summary>
+              <div class="experience-body">
+                <p data-editable="hospital-summary">I worked across Patient Care, Clinical Education, and Staff Wellness in the hospital’s rehabilitation service.</p>
+                <ul class="role-duties">
+                  <li><strong>Clinical Care</strong><p data-editable="hospital-care">Used assessment findings to develop treatment plans and recorded the care delivered for departmental census tracking.</p></li>
+                  <li><strong>Internship Coordination</strong><p data-editable="hospital-education">Coordinated rotations and lectures, developed training and evaluation materials, and moved the Clinical Skills Assessment form into a digital portal.</p></li>
+                  <li><strong>Staff Wellness</strong><p data-editable="hospital-wellness">Prepared exercise plans for hospital employees and gave talks at health and fitness programs organized by the Public Health Unit.</p></li>
+                </ul>
+                <div class="role-links"><a href="#opd-hub">Explore OPD Hub <svg class="project-arrow" aria-hidden="true"><use href="#icon-chevron"/></svg></a><a href="#internship-grading">Explore Internship Grading <svg class="project-arrow" aria-hidden="true"><use href="#icon-chevron"/></svg></a></div>
+              </div>
+            </details>
+            <details name="experience-role">
+              <summary><span><strong>Provincial Department of Health Office</strong><small>Health Program Monitoring and Reporting</small></span></summary>
+              <div class="experience-body">
+                <p data-editable="health-office-summary">I supported COVID-19 monitoring at the provincial health office.</p>
+                <ul class="role-duties">
+                  <li><strong>Daily Monitoring</strong><p data-editable="health-office-monitoring">Maintained the daily count of patients with COVID-19 for program monitoring.</p></li>
+                  <li><strong>Reporting</strong><p data-editable="health-office-reporting">Summarized the daily figures for the supervising officer in weekly and monthly updates.</p></li>
+                </ul>
+              </div>
+            </details>
+            <details name="experience-role">
+              <summary><span><strong>Independent Home Care</strong><small>Physical Therapist</small></span></summary>
+              <div class="experience-body">
+                <p data-editable="home-care-summary">I provided Physical Therapy through home visits.</p>
+                <ul class="role-duties">
+                  <li><strong>Assessment and Treatment</strong><p data-editable="home-care-treatment">Used my clinical assessment and judgment to develop an individual treatment plan for each patient.</p></li>
+                  <li><strong>Visit Coordination</strong><p data-editable="home-care-coordination">Scheduled appointments and coordinated with physicians on treatment plans and patient progress.</p></li>
+                </ul>
+              </div>
+            </details>
+          </div>
+        </section>
+      </div>
+      <section class="story-band experience-highlights" aria-labelledby="experience-highlights-title">
+        <div class="wrap">
+          <div class="band-heading highlights-heading">
+            <h3 id="experience-highlights-title" data-reveal>Selected contributions<span class="period">.</span></h3>
+            <span class="story-character story-watering" aria-hidden="true" data-reveal="fade"></span>
+          </div>
+          <div class="experience-outcomes">
+            <details name="experience-highlight" data-reveal>
+              <summary><span><strong>Paperless OSCE</strong><small>Clinical Skills Assessment</small></span></summary>
+              <div class="experience-story"><p>Moved the intern assessment grading sheet into a digital portal, eliminating printed copies.</p><a href="#internship-grading">View Internship Grading <svg class="project-arrow" aria-hidden="true"><use href="#icon-chevron"/></svg></a></div>
+            </details>
+            <details name="experience-highlight" data-reveal>
+              <summary><span><strong>3–5 days</strong><small>Lecture rescheduling notice</small></span></summary>
+              <div class="experience-story"><p>Drafted notice guidelines for lecture changes and built rotation schedules with double-booking and coverage checks.</p></div>
+            </details>
+            <details name="experience-highlight" data-reveal>
+              <summary><span><strong>4 disciplines</strong><small>Continuing Professional Development</small></span></summary>
+              <div class="experience-story"><p>Coordinated Continuing Professional Development applications for a multidisciplinary dysphagia seminar.</p><a href="#professional-development">View professional development <svg class="project-arrow" aria-hidden="true"><use href="#icon-chevron"/></svg></a></div>
+            </details>
+            <details name="experience-highlight" data-reveal>
+              <summary><span><strong>3 months</strong><small>Functional fitness challenge</small></span></summary>
+              <div class="experience-story"><p>Coordinated baseline assessments and facilitated weekly metabolic conditioning and boxing sessions.</p></div>
+            </details>
+          </div>
+        </div>
+      </section>
+      <div class="wrap">
+        <div class="section-next">
+          <p data-reveal>Looking for someone with experience in both Clinical Care and Healthcare Technology?</p>
+          <a class="pill pill-dark" href="#contact" data-reveal>Contact Adrian</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about" data-portfolio-view="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <div class="about-profile">
+          <div data-view-enter>
+            <p class="eyebrow">About me</p>
+            <h2 id="about-title" data-reveal="sweep">Adrian Calderon<span class="period">.</span></h2>
+            <p class="credential" data-editable="credential-education">BS Physical Therapy · Lorma Colleges, 2019</p>
+            <p class="credential" data-editable="credential-training">Certified Sports Physical Therapist</p>
+          </div>
+          <div data-view-enter>
+            <p class="lead" data-editable="about-summary">I’m a Physical Therapist with experience in Clinical Rehabilitation, Hospital Operations, and Health Program Coordination. My independent software projects have given me hands-on experience in AI-Assisted Development, Product Planning, Quality Assurance, and Automation.</p>
+            <p data-editable="about-focus">I translate operational needs into requirements, check how an application behaves, and coordinate implementation and testing. I’m interested in Healthcare Technology, Software QA, and Workflow Automation.</p>
+          </div>
+          <!-- Introduces the roaming character; hidden when motion is reduced, since the character then stays still. -->
+          <p class="about-hint" data-view-enter><span class="about-hint-dot" aria-hidden="true"></span>Meet the character on this page. Click or tap it to play peekaboo.</p>
+        </div>
+        <div class="expertise">
+          <details data-view-enter>
+            <summary>Healthcare &amp; Operations</summary>
+            <p data-editable="expertise-care">Patient Case Management, Clinical Documentation, Census Reporting, Program Coordination, and competency-based Clinical Education.</p>
+          </details>
+          <details data-view-enter>
+            <summary id="quality-assurance">Software QA &amp; Automation</summary>
+            <p data-editable="expertise-qa">Requirements, Functional and Regression Testing, User Acceptance Testing, Defect Triage, and release runbooks. I use Codex, Claude Code, GitHub, Google Sheets, and Apps Script.</p>
+          </details>
+          <details data-view-enter>
+            <summary>Product &amp; Business</summary>
+            <p data-editable="expertise-product">Product Specification, Release Planning, Beta Onboarding, pricing and margin models, and Design Direction for small-business software.</p>
+          </details>
+        </div>
+        <div class="section-next about-next">
+          <p>Have a role or project where clinical experience and software meet?</p>
+          <a class="pill pill-dark" href="#contact">Next: Contact <svg class="project-arrow" aria-hidden="true"><use href="#project-arrow"/></svg></a>
+        </div>
+      </div>
+      <div class="about-roam" id="about-character" hidden>
+        <span class="cartoon-equipment" aria-hidden="true"></span>
+        <svg class="cartoon-clip" width="0" height="0" aria-hidden="true" focusable="false">
+          <defs><clipPath id="cartoon-shape" clipPathUnits="objectBoundingBox"><path/></clipPath></defs>
+        </svg>
+        <button class="cartoon-hit" type="button" aria-label="Play peekaboo with the character"></button>
+        <div class="cartoon-visual" aria-hidden="true">
+          <span class="cartoon-shadow" aria-hidden="true"></span>
+          <span class="cartoon-sprite" aria-hidden="true"></span>
+          <span class="cartoon-sprite cartoon-blend" hidden></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" data-portfolio-view="contact" data-pointer aria-labelledby="contact-title">
+      <div class="wrap contact-inner">
+        <div data-view-enter>
+          <h2 id="contact-title" data-editable="contact-heading">Let’s connect<span class="period">.</span></h2>
+          <p class="contact-lead" data-editable="contact-intro">I’m interested in roles and collaborations where healthcare experience and software can improve how teams work.</p>
+          <ul class="contact-topics">
+            <li>Healthcare Technology</li>
+            <li>Software Quality Assurance</li>
+            <li>Workflow Automation</li>
+          </ul>
+        </div>
+        <div class="contact-card" data-view-enter>
+          <h3>Get in touch</h3>
+          <p><a class="contact-address" href="mailto:calderon.adcarlo@gmail.com">calderon.adcarlo@gmail.com</a></p>
+          <div class="contact-actions">
+            <a class="pill pill-accent" href="mailto:calderon.adcarlo@gmail.com">Email Adrian</a>
+            <button class="pill" type="button" id="copy-email" hidden>Copy address</button>
+          </div>
+          <p class="copy-status" id="copy-status" role="status"></p>
+          <ul class="contact-profiles" role="list" data-profile-links hidden>
+            <li hidden><a href="#contact" data-profile-link="linkedin">LinkedIn <svg class="project-arrow" aria-hidden="true"><use href="#project-arrow"/></svg></a></li>
+            <li hidden><a href="#contact" data-profile-link="resume">Résumé (PDF) <svg class="project-arrow" aria-hidden="true"><use href="#project-arrow"/></svg></a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="footer-note"><span>© 2026 Adrian Calderon</span> <span>Physical Therapist · Healthcare Technology</span></p>
+      <ul class="footer-links" role="list" aria-label="Contact and profiles">
+        <li><a href="mailto:calderon.adcarlo@gmail.com">Email</a></li>
+        <li hidden><a href="#contact" data-profile-link="linkedin">LinkedIn</a></li>
+        <li hidden><a href="#contact" data-profile-link="resume">Résumé (PDF)</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <aside class="editor" id="editor-toolbar" aria-label="Local portfolio editor" hidden>
+    <strong>Local editor</strong>
+    <span id="editor-status" role="status">Select text to edit</span>
+    <button type="button" id="editor-save">Save</button>
+    <button type="button" id="editor-preview">Preview</button>
+    <button type="button" id="editor-download">Download HTML</button>
+    <button type="button" id="editor-reset">Reset</button>
+  </aside>
+</body>
+</html>
